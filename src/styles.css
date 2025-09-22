@@ -18,8 +18,12 @@ img{
 }
 
 .flip-card-back {
-    background-color: #ff5722;
+    position: absolute;
+    top: 0;
+    /* background-color: #ff5722; */
     color : #fff;
+    /* transform: rotateY(180deg); */
+    z-index: 1;
 }
 .flip-card-back .back-header {
     height: 45px;
@@ -36,4 +40,15 @@ img{
     height: 100%;
     transition: transform .6s;
     transform-style: preserve-3d;
+}
+
+.flip-card-back .flip-card-front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.flip-card:hover .flip-card-inner{
+    transform: rotateY(180deg);
 }
