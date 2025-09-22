@@ -12,3 +12,8 @@
     height: 450px;
     margin: auto;
 }
+
+.flip-card-back {
+    background-color: #ff5722;
+    color : #fff;
+}
